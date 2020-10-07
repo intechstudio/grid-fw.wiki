@@ -50,14 +50,13 @@ As the Grid Editor highlights the modules using older firmware, the notification
 We have two release branches, where you can download the latest firmware.
 
 ##### 	Stable
-
-This is the **stable**, up-to-date release of the **Grid Firmware**. Mostly you will want to download this one!
 [![GitHub release](https://img.shields.io/github/release/intechstudio/grid-fw)](https://github.com/intechstudio/grid-fw/releases/latest)
+This is the **stable**, up-to-date release of the **Grid Firmware**. Mostly you will want to download this one!
 
 ##### 	Nightly
-
-We use these releases to **test** and **develop** new features. Use these releases at your own risk!
 [![Only 32 Kb](https://badge-size.herokuapp.com/intechstudio/grid-fw/master/grid_toplevel/grid_toplevel_release.uf2)](https://github.com/intechstudio/grid-fw/tree/master/grid_toplevel/grid_toplevel_release.uf2)
+We use these releases to **test** and **develop** new features. Use these releases at your own risk!
+
 
 ### How to update the firmware on a Grid module?
 
