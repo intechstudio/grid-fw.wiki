@@ -1,3 +1,15 @@
+- [Grid Firmware](#grid-firmware)
+  * [Updating the Grid Firmware](#updating-the-grid-firmware)
+    + [How to check if you need the latest firmware?](#how-to-check-if-you-need-the-latest-firmware-)
+    + [How to download the latest firmware?](#how-to-download-the-latest-firmware-)
+      - [Download through the Grid Editor link](#download-through-the-grid-editor-link)
+      - [Download manually from the repository](#download-manually-from-the-repository)
+        * [Stable](#stable)
+        * [Nightly](#nightly)
+    + [How to update the firmware on a Grid module?](#how-to-update-the-firmware-on-a-grid-module-)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
 # Grid Firmware
 
 Firmware is a software program permanently etched into a hardware device such as a keyboards, hard drive, BIOS, or video cards. Grid modules are no exception, the **Grid Firmware** is running on each control module. 
