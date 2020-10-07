@@ -20,6 +20,8 @@ Default settings:
 - 4x color coded banks;
 - MIDI settings layout following the dynamic layout pattern.
 
+![dynamic midi mapping](https://raw.githubusercontent.com/intechstudio/grid-editor/master/wiki/assets/FirmwareFlow-Midi_Mapping.png)
+
 ## Updating the Grid Firmware
 
 From time to time we update the **Grid Firmware** and release new versions, that include bug fixes and feature requests. We are hosting the latest firmware versions on **GitHub**, a widely used software development platform. 
