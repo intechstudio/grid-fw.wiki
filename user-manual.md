@@ -43,7 +43,7 @@ The Grid firmware is open source, with its repository being available here: [gri
 
 #### Download through the Grid Editor link
 
-As the Grid Editor highlights the modules using older firmware, the notification bar contains a link pointing at the latest stable release. Click on this link and save the file to your local drive (.zip? extension is what? virus?).
+As the Grid Editor highlights the modules using older firmware, the notification bar contains a link pointing at the latest stable release. Click on this link and save the file to your local drive.
 
 #### Download manually from the repository
 
@@ -52,14 +52,12 @@ We have two release branches, where you can download the latest firmware.
 ##### 	Stable
 
 This is the **stable**, up-to-date release of the **Grid Firmware**. Mostly you will want to download this one!
-
-[Latest Stable Release](https://github.com/IntechStudioDev/grid-fw/releases/latest)
+[![GitHub release](https://img.shields.io/github/release/intechstudio/grid-fw)](https://github.com/intechstudio/grid-fw/releases/latest)
 
 ##### 	Nightly
 
 We use these releases to **test** and **develop** new features. Use these releases at your own risk!
-
-[Nightly Release](https://github.com/IntechStudioDev/grid-fw/blob/master/grid_toplevel/grid_toplevel_release.uf2)
+[![Only 32 Kb](https://badge-size.herokuapp.com/intechstudio/grid-fw/master/grid_toplevel/grid_toplevel_release.uf2)](https://github.com/intechstudio/grid-fw/tree/master/grid_toplevel/grid_toplevel_release.uf2)
 
 ### How to update the firmware on a Grid module?
 
